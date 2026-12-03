@@ -1,0 +1,45 @@
+[
+  {
+    "id": "dnd-ai",
+    "title": "DunDrAI",
+    "type": "Personal project · In development",
+    "description": "A real-time Dungeons & Dragons platform. Players can share a campaign with an AI Dungeon Master or AI party members, with support for English and Ukrainian.",
+    "stack": "Next.js, TypeScript, NestJS, Socket.IO, PostgreSQL, Gemini",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/Moonraye/dnd.ai" }
+    ]
+  },
+  {
+    "id": "ankihoi",
+    "title": "Project Ankihoi",
+    "type": "Team project · Full stack",
+    "description": "A spaced-repetition flashcard app. I implemented Google and GitHub sign-in across the frontend and API, plus deck import and export in JSON, CSV, and HTML.",
+    "stack": "TypeScript, Next.js, NestJS, Prisma, PostgreSQL",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/CNX-UA/project-ankihoi" },
+      { "label": "Sign-in PR", "url": "https://github.com/CNX-UA/project-ankihoi/pull/1" },
+      { "label": "Import/export PR", "url": "https://github.com/CNX-UA/project-ankihoi/pull/3" }
+    ]
+  },
+  {
+    "id": "feelgood",
+    "title": "FeelGood Tracker",
+    "type": "Personal project",
+    "description": "A strength-training app for logging sets and saving reusable workouts. I built workout templates and added Supabase sign-in and history. Workouts in progress survive a page refresh.",
+    "stack": "React, JavaScript, Material UI, Zustand, TanStack Query, Supabase",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/Moonraye/FeelGood-Tracker" }
+    ]
+  },
+  {
+    "id": "tusk",
+    "title": "Project Tusk",
+    "type": "Team project · Frontend",
+    "description": "A project management app for teams, projects, and tasks. I built the React Kanban board, where cards move immediately while the app saves the change in the background.",
+    "stack": "React, JavaScript, Material UI, TanStack Query",
+    "links": [
+      { "label": "GitHub", "url": "https://github.com/CNX-UA/project-tusk" },
+      { "label": "Kanban PR", "url": "https://github.com/CNX-UA/project-tusk/pull/29" }
+    ]
+  }
+]
